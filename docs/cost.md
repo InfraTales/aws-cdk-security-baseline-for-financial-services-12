@@ -6,7 +6,7 @@ This is a reference cost model. Actual costs vary by usage, region, and configur
 
 ## Key Cost Drivers
 
-- Shield Advanced costs a flat $3,000/month minimum — for most financial workloads below enterprise scale, Shield Standard plus WAF managed rules gives 80% of the protection at near-zero incremental cost [inferred]
+- Shield Advanced costs a flat $3,000/month minimum — for most financial workloads below enterprise scale, Shield Standard plus WAF managed rules covers the common cases at far lower incremental cost — a qualitative trade-off, not a measured percentage of protection [inferred]
 - Hardcoding Environment='production' in bin/tap.ts while also accepting an environmentSuffix context variable creates a tag inconsistency — the resource tag says 'production' even when deploying to dev, breaking any cost allocation or compliance query that filters on the Environment tag [from-code]
 
 ## Estimated Monthly Cost
